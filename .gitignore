@@ -1,0 +1,12 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+
+# Generated build directories
+Debug/
+Release/
+build/
+
+# Eclipse workspace metadata
+.metadata/
