@@ -1,0 +1,23 @@
+BEGIN
+
+    SET firstName TO "Elias"
+    SET lastName TO "Mercer"
+    SET streetAddress TO "417 Raven Lane"
+    SET city TO "Ashford"
+    SET zipCode TO "04821"
+    
+    PRINT "Fictional Character Information"
+
+    PRINT "First Name: " + firstName
+    
+    PRINT "Last Name: " + lastName
+
+    PRINT "Street Address: " + streetAddress
+
+    PRINT "City: " + city
+
+    PRINT "Zip Code: " + zipCode
+
+   
+
+END
